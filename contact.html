@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подорожі — Контакти</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="head">
+        <a href="index.html" class="brand">
+            <img src="img/logo.png" class="logo" alt="Логотип Подорожі">
+            <span>Подорожі</span>
+        </a>
+        <nav class="menu">
+            <ul class="menu-links">
+                <li class="menu-item"><a href="index.html" class="menu-item-link">Головна</a></li>
+                <li class="menu-item"><a href="destinations.html" class="menu-item-link">Напрямки</a></li>
+                <li class="menu-item"><a href="contact.html" class="menu-item-link active">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact">
+        <h2 class="contact-title">Контакти</h2>
+        <p class="section-subtitle">Маєте запитання щодо маршруту чи бронювання? Напишіть нам!</p>
+        <form class="form" onsubmit="event.preventDefault(); alert('Повідомлення надіслано! Дякуємо за звернення.');">
+            <label for="name" class="form-label">Ім'я:</label>
+            <input type="text" id="name" class="form-input" placeholder="Ваше ім'я" required>
+
+            <label for="email" class="form-label">Електронна пошта:</label>
+            <input type="email" id="email" class="form-input" placeholder="example@mail.com" required>
+
+            <label for="message" class="form-label">Повідомлення:</label>
+            <textarea id="message" rows="5" class="form-textarea" placeholder="Напишіть, куди мрієте вирушити..." required></textarea>
+
+            <button type="submit" class="form-button">Відправити</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p class="footer-info">&copy; 2026 Подорожі. Виконав: <strong>Станіслав</strong>. Всі права захищено.</p>
+    </footer>
+</body>
+</html>
